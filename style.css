@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;0,800;1,500&family=Sriracha&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Sarabun', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #ff0000;  
+  padding: 16px;
+  line-height: 1.5;
+  color: #fff;
+}
+
+/* หัวข้อ */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* ใช้ฟอนต์ Sriracha บางส่วน */
+h3 {
+  font-family: 'Sriracha', cursive;
+  font-size: clamp(1.2rem, 4vw, 1.8rem);
+  font-weight: 600;
+}
+
+h5 {
+  font-family: 'Sriracha', cursive;
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  font-weight: 400;
+}
+
+h6 {
+  font-family: 'Sriracha', cursive;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  font-weight: 300;
+}
+
+/* เนื้อหา */
+p {
+  font-size: clamp(1rem, 4vw, 1.25rem);
+  font-weight: 400;
+  text-align: justify;
+  text-indent: 1.5em;
+  margin-bottom: 12px;
+}
+
+/* รูปภาพ responsive */
+img {
+  width: 100%;         /* เต็มจอมือถือ */
+  max-width: 800px;    /* ไม่ใหญ่เกินไปบนจอใหญ่ */
+  height: auto;
+  border-radius: 10px;
+  margin: 12px auto;
+  display: block;      /* จัดกลาง */
+}
